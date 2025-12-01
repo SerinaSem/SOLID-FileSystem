@@ -1,0 +1,3 @@
+interface FileContent {
+    String asString () ;
+}
